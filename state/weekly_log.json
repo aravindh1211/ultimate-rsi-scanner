@@ -970,5 +970,90 @@
         "ursi": 77.63
       }
     }
+  },
+  {
+    "approaching_triggered": {
+      "ASIANPAINT.NS": {
+        "est_weeks": 3.4,
+        "gap": 4.99,
+        "signal": 39.33,
+        "ursi": 34.34
+      },
+      "GODREJPROP.NS": {
+        "est_weeks": 5.8,
+        "gap": 3.58,
+        "signal": 37.7,
+        "ursi": 34.12
+      },
+      "NESTLEIND.NS": {
+        "est_weeks": 3.9,
+        "gap": 9.81,
+        "signal": 35.67,
+        "ursi": 25.87
+      },
+      "NFLX": {
+        "est_weeks": 3.5,
+        "gap": 1.12,
+        "signal": 14.81,
+        "ursi": 13.69
+      },
+      "NTPC.NS": {
+        "est_weeks": 2.0,
+        "gap": 1.44,
+        "signal": 28.59,
+        "ursi": 27.16
+      },
+      "O": {
+        "est_weeks": 0.7,
+        "gap": 1.37,
+        "signal": 39.24,
+        "ursi": 37.87
+      },
+      "POWERGRID.NS": {
+        "est_weeks": 1.6,
+        "gap": 1.82,
+        "signal": 30.55,
+        "ursi": 28.73
+      },
+      "ZEEL.NS": {
+        "est_weeks": 5.1,
+        "gap": 6.79,
+        "signal": 30.11,
+        "ursi": 23.32
+      },
+      "^CNXAUTO": {
+        "est_weeks": 5.4,
+        "gap": 1.28,
+        "signal": 44.9,
+        "ursi": 43.62
+      },
+      "^CNXMNC": {
+        "est_weeks": 3.7,
+        "gap": 7.57,
+        "signal": 41.81,
+        "ursi": 34.24
+      },
+      "^CNXPSE": {
+        "est_weeks": 3.4,
+        "gap": 3.51,
+        "signal": 33.54,
+        "ursi": 30.02
+      },
+      "^DJT": {
+        "est_weeks": 0.5,
+        "gap": 0.91,
+        "signal": 48.79,
+        "ursi": 47.88
+      }
+    },
+    "date": "2026-12-04",
+    "total_scanned": 164,
+    "triggered": {},
+    "trim_triggered": {
+      "PERSISTENT.NS": {
+        "prev_ursi": 80.14,
+        "ursi": 77.62
+      }
+    }
   }
 ]
