@@ -1055,5 +1055,154 @@
         "ursi": 77.62
       }
     }
+  },
+  {
+    "approaching_triggered": {
+      "BKNG": {
+        "est_weeks": 3.6,
+        "gap": 5.34,
+        "signal": 26.47,
+        "ursi": 21.13
+      },
+      "CAT": {
+        "est_weeks": 3.9,
+        "gap": 11.52,
+        "signal": 42.5,
+        "ursi": 30.98
+      },
+      "CESC.NS": {
+        "est_weeks": 1.3,
+        "gap": 2.26,
+        "signal": 19.88,
+        "ursi": 17.62
+      },
+      "COALINDIA.NS": {
+        "est_weeks": 4.4,
+        "gap": 1.76,
+        "signal": 31.9,
+        "ursi": 30.14
+      },
+      "EEM": {
+        "est_weeks": 5.0,
+        "gap": 12.94,
+        "signal": 49.05,
+        "ursi": 36.11
+      },
+      "FCX": {
+        "est_weeks": 5.0,
+        "gap": 15.92,
+        "signal": 46.88,
+        "ursi": 30.96
+      },
+      "GC=F": {
+        "est_weeks": 4.0,
+        "gap": 6.86,
+        "signal": 30.62,
+        "ursi": 23.76
+      },
+      "GOLDBEES.NS": {
+        "est_weeks": 5.1,
+        "gap": 14.32,
+        "signal": 39.29,
+        "ursi": 24.97
+      },
+      "GOOGL": {
+        "est_weeks": 2.9,
+        "gap": 7.48,
+        "signal": 45.89,
+        "ursi": 38.41
+      },
+      "NESTLEIND.NS": {
+        "est_weeks": 3.5,
+        "gap": 5.87,
+        "signal": 33.45,
+        "ursi": 27.58
+      },
+      "NTPC.NS": {
+        "est_weeks": 0.2,
+        "gap": 0.14,
+        "signal": 28.34,
+        "ursi": 28.19
+      },
+      "NVDA": {
+        "est_weeks": 5.0,
+        "gap": 15.13,
+        "signal": 47.99,
+        "ursi": 32.87
+      },
+      "PLD": {
+        "est_weeks": 1.1,
+        "gap": 2.89,
+        "signal": 35.24,
+        "ursi": 32.35
+      },
+      "SI=F": {
+        "est_weeks": 4.2,
+        "gap": 6.93,
+        "signal": 25.93,
+        "ursi": 18.99
+      },
+      "TATAPOWER.NS": {
+        "est_weeks": 3.5,
+        "gap": 5.73,
+        "signal": 30.51,
+        "ursi": 24.78
+      },
+      "TORNTPOWER.NS": {
+        "est_weeks": 3.3,
+        "gap": 3.56,
+        "signal": 31.22,
+        "ursi": 27.65
+      },
+      "^CNXMNC": {
+        "est_weeks": 5.2,
+        "gap": 6.13,
+        "signal": 39.82,
+        "ursi": 33.7
+      },
+      "^CNXPSE": {
+        "est_weeks": 2.9,
+        "gap": 2.33,
+        "signal": 32.79,
+        "ursi": 30.46
+      },
+      "^SOX": {
+        "est_weeks": 3.3,
+        "gap": 11.74,
+        "signal": 53.55,
+        "ursi": 41.81
+      }
+    },
+    "date": "2026-12-18",
+    "total_scanned": 164,
+    "triggered": {
+      "AVGO": {
+        "deep_accum": false,
+        "deep_accum_low": 22.6,
+        "prev_ursi": 32.63,
+        "signal": 36.57,
+        "ursi": 42.97
+      },
+      "EQIX": {
+        "deep_accum": false,
+        "deep_accum_low": 45.26,
+        "prev_ursi": 48.03,
+        "signal": 55.57,
+        "ursi": 56.36
+      },
+      "POWERGRID.NS": {
+        "deep_accum": false,
+        "deep_accum_low": 21.28,
+        "prev_ursi": 30.19,
+        "signal": 30.51,
+        "ursi": 30.57
+      }
+    },
+    "trim_triggered": {
+      "PHOENIXLTD.NS": {
+        "prev_ursi": 81.29,
+        "ursi": 78.08
+      }
+    }
   }
 ]
