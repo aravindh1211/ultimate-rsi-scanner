@@ -1204,5 +1204,104 @@
         "ursi": 78.08
       }
     }
+  },
+  {
+    "approaching_triggered": {
+      "ASIANPAINT.NS": {
+        "est_weeks": 0.2,
+        "gap": 0.35,
+        "signal": 39.68,
+        "ursi": 39.32
+      },
+      "BKNG": {
+        "est_weeks": 3.6,
+        "gap": 4.62,
+        "signal": 25.76,
+        "ursi": 21.13
+      },
+      "CAT": {
+        "est_weeks": 3.7,
+        "gap": 9.27,
+        "signal": 41.07,
+        "ursi": 31.8
+      },
+      "CESC.NS": {
+        "est_weeks": 1.4,
+        "gap": 2.51,
+        "signal": 19.49,
+        "ursi": 16.98
+      },
+      "ETH-USD": {
+        "est_weeks": 4.3,
+        "gap": 10.7,
+        "signal": 44.01,
+        "ursi": 33.31
+      },
+      "GOLDBEES.NS": {
+        "est_weeks": 4.9,
+        "gap": 12.32,
+        "signal": 37.41,
+        "ursi": 25.08
+      },
+      "GOOGL": {
+        "est_weeks": 2.0,
+        "gap": 4.63,
+        "signal": 45.18,
+        "ursi": 40.55
+      },
+      "NESTLEIND.NS": {
+        "est_weeks": 4.4,
+        "gap": 5.83,
+        "signal": 32.56,
+        "ursi": 26.72
+      },
+      "NTPC.NS": {
+        "est_weeks": 4.6,
+        "gap": 0.87,
+        "signal": 28.17,
+        "ursi": 27.31
+      },
+      "NVDA": {
+        "est_weeks": 4.1,
+        "gap": 12.65,
+        "signal": 46.12,
+        "ursi": 33.47
+      },
+      "PLD": {
+        "est_weeks": 0.0,
+        "gap": 0.1,
+        "signal": 35.12,
+        "ursi": 35.02
+      },
+      "XRP-USD": {
+        "est_weeks": 2.4,
+        "gap": 2.74,
+        "signal": 15.29,
+        "ursi": 12.55
+      },
+      "^SOX": {
+        "est_weeks": 4.2,
+        "gap": 11.02,
+        "signal": 51.87,
+        "ursi": 40.85
+      }
+    },
+    "date": "2026-12-25",
+    "total_scanned": 164,
+    "triggered": {
+      "O": {
+        "deep_accum": false,
+        "deep_accum_low": 29.41,
+        "prev_ursi": 35.09,
+        "signal": 38.46,
+        "ursi": 39.38
+      }
+    },
+    "trim_triggered": {
+      "PERSISTENT.NS": {
+        "prev_ursi": 84.6,
+        "ursi": 79.32
+      }
+    }
   }
 ]
